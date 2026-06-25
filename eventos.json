@@ -1,0 +1,76 @@
+{
+  "eventos": [
+    {
+      "nombre": "Senderismo",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 30,
+      "horario_recogida": "08:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Buceo",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 50,
+      "horario_recogida": "08:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Escalada",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 70,
+      "horario_recogida": "07:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Rafting",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 60,
+      "horario_recogida": "09:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Paracaidismo",
+      "tipo": "diurno",
+      "duracion_horas": 3,
+      "costo_por_persona": 150,
+      "horario_recogida": "17:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Ciclismo de montaña",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 40,
+      "horario_recogida": "07:30",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Kayak en río",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 45,
+      "horario_recogida": "08:30",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Observación de las estrellas",
+      "tipo": "nocturno",
+      "duracion": 1,
+      "costo_por_persona": 60,
+      "horario_recogida": "18:00",
+      "punto_recogida": "Hotel Central"
+    },
+    {
+      "nombre": "Camping en la montaña",
+      "tipo": "diurno",
+      "duracion": 1,
+      "costo_por_persona": 120,
+      "horario_recogida": "06:00",
+      "punto_recogida": "Hotel Central"
+    }
+  ]
+}
