@@ -8,7 +8,7 @@ def main():
     root.title("Sistema de Excursiones")
     root.attributes("-fullscreen", True)
 
-    titulo = tk.Label(root, text="Menú Principal", font=("Arial", 28, "bold"))
+    titulo = tk.Label(root, text="Excursiones y eventos", font=("Arial", 28, "bold"))
     titulo.pack(pady=40)
 
     # Botón Guía
