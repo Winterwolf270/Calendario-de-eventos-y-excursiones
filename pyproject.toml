@@ -1,0 +1,7 @@
+[project]
+nombre del proyecto = "Excursiones y eventos"
+versión = "1.0.0"
+descripción = "Sistema de reservas de excursiones con catálogo, calendario y validaciones."
+Nombre(aunque no se si sea del todo necesario esta) = "Bryan"
+versión de python necesaria = yo lo he estado trabajando en las ultimas versiones, pero deberia de poderse trabajar en versiones un poco mas viejas ya que no uso librerias externas a python
+dependencies = []

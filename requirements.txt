@@ -1,0 +1,2 @@
+# Dependencias del proyecto: como tal use las librerias normales de python(tkinter, json y datetime), no se si esto lo tengo que poner ya que no es una libreria externa de python
+tk
